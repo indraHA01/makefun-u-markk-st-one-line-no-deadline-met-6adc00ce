@@ -1,0 +1,1 @@
+{"description":"One Line, No Deadline Met entry for make.fun — a single-line joke excusing a missed deadline, capped at 200 characters.","engines":{"node":">=22.18"},"license":"MIT","name":"makefun-u-markk-st-one-line-no-deadline-met-6adc00ce","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
